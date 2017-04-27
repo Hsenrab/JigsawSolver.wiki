@@ -11,12 +11,11 @@ Welcome to the JigsawSolver wiki!
 
 1. Solve jigsaw
     * Physical Mechanism to photograph pieces.
-    * Physical Mechanism to put piece in jigsaw
+    * Physical Mechanism to put piece in jigsaw.
     * Human readable representation of solved/partially solved jigsaw.
     * Image processing to analyse single jigsaw piece and assign interesting attributes.
     * Algorithm to use these attributes to determine whether two pieces are adjacent (or how well they match)
     * Algorithm to use this information to solve the jigsaw.
-
 
 
 
